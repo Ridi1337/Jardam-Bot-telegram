@@ -1,5 +1,10 @@
+"""
+Жардам Бот — Telegram чат-бот помощи бездомным в Бишкеке
+Данные взяты из официальных источников: мэрия Бишкека, Sputnik KG, 24.kg
 
-
+Установка: pip install python-telegram-bot
+Запуск:    python yardam_bot.py
+"""
 import logging
 from telegram import Update, ReplyKeyboardMarkup, KeyboardButton
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
